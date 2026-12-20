@@ -1,0 +1,339 @@
+
+/* ==============================
+   MODERN GREEN PORTFOLIO
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f8f5;
+    color: #263b30;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+header {
+    background: #123c2b;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #0002;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #e5f5eb;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7ce3a6;
+}
+
+/* UMUM */
+section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #164b35;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #71877a;
+    font-size: 15px;
+}
+
+/* PROFIL */
+#profil {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    background: linear-gradient(
+        120deg,
+        #123c2b,
+        #16734b,
+        #239b65
+    );
+    color: white;
+}
+
+.profile-text {
+    max-width: 580px;
+}
+
+.profile-text h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.profile-text h3 {
+    color: #9bf0bd;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.profile-text p {
+    color: #e1f3e8;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.profile-text a {
+    display: inline-block;
+    background: #a5efbd;
+    color: #123c2b;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.profile-text a:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.profile-photo {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid #c4f4d3;
+    box-shadow: 0 12px 35px #0004;
+    transition: 0.3s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.04);
+}
+
+/* TENTANG SAYA */
+#tentang {
+    background: #ffffff;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background: #f3faf5;
+    padding: 35px;
+    border-radius: 15px;
+    border-left: 5px solid #26965d;
+}
+
+.about-content p {
+    color: #526b5c;
+    margin-bottom: 18px;
+}
+
+/* KEAHLIAN */
+#keahlian {
+    background: #edf5ef;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 4px solid #26965d;
+    box-shadow: 0 5px 20px #164b3510;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #164b3520;
+}
+
+.skill-card h3 {
+    color: #16734b;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.skill-card p {
+    color: #687d70;
+    font-size: 14px;
+}
+
+/* PENGALAMAN */
+#pengalaman {
+    background: white;
+}
+
+.experience {
+    max-width: 800px;
+    margin: auto;
+}
+
+.experience-item {
+    border-left: 4px solid #26965d;
+    padding: 8px 0 30px 25px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.experience-item::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 12px;
+    width: 14px;
+    height: 14px;
+    background: #26965d;
+    border-radius: 50%;
+}
+
+.experience-item h3 {
+    color: #16734b;
+    margin-bottom: 8px;
+}
+
+.experience-item p {
+    color: #687d70;
+}
+
+/* KONTAK */
+#kontak {
+    text-align: center;
+    background: #edf5ef;
+}
+
+.contact-box {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #164b3512;
+    border-top: 4px solid #26965d;
+}
+
+.contact-box p {
+    margin: 18px 0;
+    color: #526b5c;
+    font-size: 15px;
+}
+
+.contact-box a {
+    color: #16834e;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-box a:hover {
+    color: #0c482c;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background: #123c2b;
+    color: #d8eee0;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    #profil {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .profile-text h1 {
+        font-size: 34px;
+    }
+
+    .profile-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .about-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .profile-text h1 {
+        font-size: 29px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .contact-box {
+        padding: 25px 15px;
+    }
+}
